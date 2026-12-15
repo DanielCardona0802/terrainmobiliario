@@ -1,0 +1,9 @@
+rules_version = '2';
+// Las fotos públicas se sirven por URL pública del bucket; nadie escribe desde el cliente.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

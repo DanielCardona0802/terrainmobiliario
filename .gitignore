@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+# Datos y archivos locales del modo desarrollo
+.data/
+*.log
+.DS_Store
+# Credenciales de Firebase / Google Cloud: nunca al repositorio
+*service-account*.json
+firebase-debug.log
+.firebase/
