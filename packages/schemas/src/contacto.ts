@@ -2,10 +2,10 @@
 export const CONTACTO = {
   whatsapp: '573126404481',
   whatsappVisible: '+57 312 640 4481',
-  // Pendiente: TERRA debe entregar los enlaces de sus redes.
+  // Una red vacía no se muestra en el sitio.
   redes: {
-    instagram: '',
-    facebook: '',
+    instagram: 'https://www.instagram.com/terraventasinmobiliarias/',
+    facebook: 'https://www.facebook.com/profile.php?id=61586615124909',
     tiktok: '',
   },
 } as const;
